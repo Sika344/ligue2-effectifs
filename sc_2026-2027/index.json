@@ -2,7 +2,7 @@
  "competition": "Ligue 2",
  "season": "2026-2027",
  "season_id": 351,
- "updated": "2026-11-28T12:50:43Z",
+ "updated": "2026-11-29T00:38:58Z",
  "matches": [
   {
    "match_id": 4063892,
@@ -1229,14 +1229,6 @@
    "score": ""
   },
   {
-   "match_id": 4064053,
-   "date": "2027-01-22",
-   "round": 18,
-   "home": "Clermont Foot",
-   "away": "Saint-Étienne",
-   "score": ""
-  },
-  {
    "match_id": 4064052,
    "date": "2027-01-22",
    "round": 18,
@@ -1250,22 +1242,6 @@
    "round": 18,
    "home": "Grenoble Foot",
    "away": "Montpellier",
-   "score": ""
-  },
-  {
-   "match_id": 4064049,
-   "date": "2027-01-22",
-   "round": 18,
-   "home": "Guingamp",
-   "away": "Nancy",
-   "score": ""
-  },
-  {
-   "match_id": 4064048,
-   "date": "2027-01-22",
-   "round": 18,
-   "home": "Metz",
-   "away": "Dijon",
    "score": ""
   },
   {
@@ -1285,19 +1261,43 @@
    "score": ""
   },
   {
-   "match_id": 4064047,
+   "match_id": 4064045,
    "date": "2027-01-22",
+   "round": 18,
+   "home": "US Boulogne",
+   "away": "Sochaux",
+   "score": ""
+  },
+  {
+   "match_id": 4064053,
+   "date": "2027-01-23",
+   "round": 18,
+   "home": "Clermont Foot",
+   "away": "Saint-Étienne",
+   "score": ""
+  },
+  {
+   "match_id": 4064048,
+   "date": "2027-01-23",
+   "round": 18,
+   "home": "Metz",
+   "away": "Dijon",
+   "score": ""
+  },
+  {
+   "match_id": 4064047,
+   "date": "2027-01-23",
    "round": 18,
    "home": "Stade de Reims",
    "away": "Red Star FC",
    "score": ""
   },
   {
-   "match_id": 4064045,
-   "date": "2027-01-22",
+   "match_id": 4064049,
+   "date": "2027-01-25",
    "round": 18,
-   "home": "US Boulogne",
-   "away": "Sochaux",
+   "home": "Guingamp",
+   "away": "Nancy",
    "score": ""
   },
   {
