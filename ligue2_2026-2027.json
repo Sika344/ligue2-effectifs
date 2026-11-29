@@ -9127,7 +9127,7 @@
      "pos": "DEF",
      "posDesc": "LWB",
      "height": 180,
-     "age": 21,
+     "age": 22,
      "photo": "",
      "photoLFP": false,
      "ajouteStatsBomb": true,
@@ -11744,7 +11744,7 @@
      "pos": "ATT",
      "posDesc": "ST",
      "height": 183,
-     "age": 21,
+     "age": 22,
      "photo": "",
      "photoLFP": false,
      "ajouteStatsBomb": true,
@@ -12419,5 +12419,5 @@
   }
  },
  "statsSource": "StatsBomb comp 8 saison 351",
- "statsUpdated": "2026-11-28 23:01 UTC"
+ "statsUpdated": "2026-11-29 11:21 UTC"
 }
