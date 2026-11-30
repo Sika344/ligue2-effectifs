@@ -4119,7 +4119,7 @@
      "pos": "DEF",
      "posDesc": "CB",
      "height": 190,
-     "age": 20,
+     "age": 21,
      "photo": "",
      "photoLFP": false,
      "ajouteStatsBomb": true,
@@ -5471,25 +5471,6 @@
      "rc": 0
     },
     {
-     "num": 19,
-     "name": "MUPEMBA",
-     "fullname": "Noa-Grace Mupemba",
-     "pos": "ATT",
-     "posDesc": "ST",
-     "height": 170,
-     "age": 24,
-     "photo": "",
-     "photoLFP": false,
-     "ajouteStatsBomb": true,
-     "g": 0,
-     "a": 0,
-     "mins": 47,
-     "yc": 0,
-     "y2": 0,
-     "rc": 0,
-     "sbId": 405985
-    },
-    {
      "num": 10,
      "name": "SELLOUKI",
      "fullname": "Malik Sellouki",
@@ -5507,6 +5488,25 @@
      "y2": 0,
      "rc": 0,
      "sbId": 86721
+    },
+    {
+     "num": 19,
+     "name": "MUPEMBA",
+     "fullname": "Noa-Grace Mupemba",
+     "pos": "ATT",
+     "posDesc": "ST",
+     "height": 170,
+     "age": 24,
+     "photo": "",
+     "photoLFP": false,
+     "ajouteStatsBomb": true,
+     "g": 0,
+     "a": 0,
+     "mins": 47,
+     "yc": 0,
+     "y2": 0,
+     "rc": 0,
+     "sbId": 405985
     }
    ]
   },
@@ -11066,25 +11066,6 @@
      "rc": 0
     },
     {
-     "num": 26,
-     "name": "BENCHAMA",
-     "fullname": "Samy Benchama",
-     "pos": "MID",
-     "posDesc": "CM",
-     "height": 187,
-     "age": 26,
-     "photo": "",
-     "photoLFP": false,
-     "ajouteStatsBomb": true,
-     "g": 0,
-     "a": 0,
-     "mins": 103,
-     "yc": 0,
-     "y2": 0,
-     "rc": 0,
-     "sbId": 45957
-    },
-    {
      "num": 18,
      "name": "BALDÉ",
      "fullname": "Ibrahima Baldé",
@@ -11121,6 +11102,25 @@
      "y2": 0,
      "rc": 0,
      "sbId": 440528
+    },
+    {
+     "num": 26,
+     "name": "BENCHAMA",
+     "fullname": "Samy Benchama",
+     "pos": "MID",
+     "posDesc": "CM",
+     "height": 187,
+     "age": 26,
+     "photo": "",
+     "photoLFP": false,
+     "ajouteStatsBomb": true,
+     "g": 0,
+     "a": 0,
+     "mins": 103,
+     "yc": 0,
+     "y2": 0,
+     "rc": 0,
+     "sbId": 45957
     }
    ]
   },
@@ -12419,5 +12419,5 @@
   }
  },
  "statsSource": "StatsBomb comp 8 saison 351",
- "statsUpdated": "2026-11-29 23:30 UTC"
+ "statsUpdated": "2026-11-30 12:22 UTC"
 }
