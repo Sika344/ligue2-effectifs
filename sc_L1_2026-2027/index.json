@@ -2,7 +2,7 @@
  "competition": "Ligue 1",
  "season": "2026-2027",
  "season_id": 351,
- "updated": "2026-11-29T13:16:27Z",
+ "updated": "2026-11-30T01:37:06Z",
  "matches": [
   {
    "match_id": 4063520,
@@ -850,7 +850,7 @@
    "round": 12,
    "home": "Auxerre",
    "away": "Olympique de Marseille",
-   "score": ""
+   "score": "0-2"
   },
   {
    "match_id": 4063777,
