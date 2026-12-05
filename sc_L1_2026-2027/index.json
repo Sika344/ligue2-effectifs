@@ -2,7 +2,7 @@
  "competition": "Ligue 1",
  "season": "2026-2027",
  "season_id": 351,
- "updated": "2026-12-05T00:55:48Z",
+ "updated": "2026-12-05T13:26:51Z",
  "matches": [
   {
    "match_id": 4063520,
@@ -874,7 +874,7 @@
    "round": 13,
    "home": "Toulouse",
    "away": "Paris Saint-Germain",
-   "score": ""
+   "score": "0-2"
   },
   {
    "match_id": 4063786,
