@@ -2,7 +2,7 @@
  "competition": "Ligue 2",
  "season": "2026-2027",
  "season_id": 351,
- "updated": "2026-12-06T01:18:26Z",
+ "updated": "2026-12-06T13:52:03Z",
  "matches": [
   {
    "match_id": 4063892,
@@ -1002,7 +1002,7 @@
    "round": 14,
    "home": "Saint-Étienne",
    "away": "Nancy",
-   "score": ""
+   "score": "0-0"
   },
   {
    "match_id": 4064012,

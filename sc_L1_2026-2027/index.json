@@ -2,7 +2,7 @@
  "competition": "Ligue 1",
  "season": "2026-2027",
  "season_id": 351,
- "updated": "2026-12-06T01:20:20Z",
+ "updated": "2026-12-06T13:54:27Z",
  "matches": [
   {
    "match_id": 4063520,
@@ -882,7 +882,7 @@
    "round": 13,
    "home": "AS Monaco",
    "away": "Angers",
-   "score": ""
+   "score": "2-1"
   },
   {
    "match_id": 4063779,
@@ -890,7 +890,7 @@
    "round": 13,
    "home": "Lens",
    "away": "Le Havre",
-   "score": ""
+   "score": "0-1"
   },
   {
    "match_id": 4063780,
@@ -898,7 +898,7 @@
    "round": 13,
    "home": "Lille",
    "away": "Auxerre",
-   "score": ""
+   "score": "1-1"
   },
   {
    "match_id": 4063778,
@@ -906,7 +906,7 @@
    "round": 13,
    "home": "Paris FC",
    "away": "Le Mans",
-   "score": ""
+   "score": "0-0"
   },
   {
    "match_id": 4063783,
@@ -914,7 +914,7 @@
    "round": 13,
    "home": "Strasbourg",
    "away": "Lorient",
-   "score": ""
+   "score": "0-2"
   },
   {
    "match_id": 4063781,
