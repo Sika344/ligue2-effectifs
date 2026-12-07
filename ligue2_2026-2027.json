@@ -3340,25 +3340,6 @@
      "rc": 0
     },
     {
-     "num": 29,
-     "name": "DECHERF",
-     "fullname": "Marco Decherf",
-     "pos": "MID",
-     "posDesc": "CDM",
-     "height": null,
-     "age": 20,
-     "photo": "",
-     "photoLFP": false,
-     "ajouteStatsBomb": true,
-     "g": 1,
-     "a": 1,
-     "mins": 184,
-     "yc": 1,
-     "y2": 0,
-     "rc": 0,
-     "sbId": 426560
-    },
-    {
      "num": 27,
      "name": "ROBINET",
      "fullname": "Thomas Robinet",
@@ -3376,6 +3357,25 @@
      "y2": 0,
      "rc": 0,
      "sbId": 7610
+    },
+    {
+     "num": 29,
+     "name": "DECHERF",
+     "fullname": "Marco Decherf",
+     "pos": "MID",
+     "posDesc": "CDM",
+     "height": null,
+     "age": 20,
+     "photo": "",
+     "photoLFP": false,
+     "ajouteStatsBomb": true,
+     "g": 1,
+     "a": 1,
+     "mins": 184,
+     "yc": 1,
+     "y2": 0,
+     "rc": 0,
+     "sbId": 426560
     }
    ]
   },
@@ -5473,25 +5473,6 @@
      "rc": 0
     },
     {
-     "num": 10,
-     "name": "SELLOUKI",
-     "fullname": "Malik Sellouki",
-     "pos": "ATT",
-     "posDesc": "ST",
-     "height": 177,
-     "age": 26,
-     "photo": "",
-     "photoLFP": false,
-     "ajouteStatsBomb": true,
-     "g": 0,
-     "a": 0,
-     "mins": 173,
-     "yc": 0,
-     "y2": 0,
-     "rc": 0,
-     "sbId": 86721
-    },
-    {
      "num": 19,
      "name": "MUPEMBA",
      "fullname": "Noa-Grace Mupemba",
@@ -5509,6 +5490,25 @@
      "y2": 0,
      "rc": 0,
      "sbId": 405985
+    },
+    {
+     "num": 10,
+     "name": "SELLOUKI",
+     "fullname": "Malik Sellouki",
+     "pos": "ATT",
+     "posDesc": "ST",
+     "height": 177,
+     "age": 26,
+     "photo": "",
+     "photoLFP": false,
+     "ajouteStatsBomb": true,
+     "g": 0,
+     "a": 0,
+     "mins": 173,
+     "yc": 0,
+     "y2": 0,
+     "rc": 0,
+     "sbId": 86721
     }
    ]
   },
@@ -9737,25 +9737,6 @@
      "rc": 0
     },
     {
-     "num": 21,
-     "name": "HACHEM",
-     "fullname": "Abdelsamad Hachem",
-     "pos": "ATT",
-     "posDesc": "ST",
-     "height": 188,
-     "age": 24,
-     "photo": "",
-     "photoLFP": false,
-     "ajouteStatsBomb": true,
-     "g": 0,
-     "a": 0,
-     "mins": 5,
-     "yc": 0,
-     "y2": 0,
-     "rc": 0,
-     "sbId": 440100
-    },
-    {
      "num": 26,
      "name": "HACHEM",
      "fullname": "Ryad Hachem",
@@ -9773,6 +9754,25 @@
      "y2": 0,
      "rc": 0,
      "sbId": 133468
+    },
+    {
+     "num": 21,
+     "name": "HACHEM",
+     "fullname": "Abdelsamad Hachem",
+     "pos": "ATT",
+     "posDesc": "ST",
+     "height": 188,
+     "age": 24,
+     "photo": "",
+     "photoLFP": false,
+     "ajouteStatsBomb": true,
+     "g": 0,
+     "a": 0,
+     "mins": 5,
+     "yc": 0,
+     "y2": 0,
+     "rc": 0,
+     "sbId": 440100
     }
    ]
   },
@@ -12441,5 +12441,5 @@
   }
  },
  "statsSource": "StatsBomb comp 8 saison 351",
- "statsUpdated": "2026-12-06 11:38 UTC"
+ "statsUpdated": "2026-12-06 23:15 UTC"
 }

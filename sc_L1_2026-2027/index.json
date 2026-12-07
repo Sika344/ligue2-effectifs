@@ -2,7 +2,7 @@
  "competition": "Ligue 1",
  "season": "2026-2027",
  "season_id": 351,
- "updated": "2026-12-06T13:54:27Z",
+ "updated": "2026-12-07T01:06:08Z",
  "matches": [
   {
    "match_id": 4063520,
@@ -938,7 +938,7 @@
    "round": 13,
    "home": "Troyes",
    "away": "Lyon",
-   "score": ""
+   "score": "1-2"
   },
   {
    "match_id": 4063793,
