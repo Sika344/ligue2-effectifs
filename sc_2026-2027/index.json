@@ -2,7 +2,7 @@
  "competition": "Ligue 2",
  "season": "2026-2027",
  "season_id": 351,
- "updated": "2026-12-08T07:05:05Z",
+ "updated": "2026-12-08T17:38:02Z",
  "matches": [
   {
    "match_id": 4063892,
@@ -1010,7 +1010,7 @@
    "round": 14,
    "home": "Rodez",
    "away": "Stade de Reims",
-   "score": ""
+   "score": "0-1"
   },
   {
    "match_id": 4064025,
