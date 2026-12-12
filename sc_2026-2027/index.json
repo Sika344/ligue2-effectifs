@@ -2,7 +2,7 @@
  "competition": "Ligue 2",
  "season": "2026-2027",
  "season_id": 351,
- "updated": "2026-12-12T06:36:42Z",
+ "updated": "2026-12-12T17:44:03Z",
  "matches": [
   {
    "match_id": 4063892,
@@ -1018,7 +1018,7 @@
    "round": 15,
    "home": "Guingamp",
    "away": "Dijon",
-   "score": ""
+   "score": "0-1"
   },
   {
    "match_id": 4064018,
@@ -1034,7 +1034,7 @@
    "round": 15,
    "home": "Nantes",
    "away": "FC Annecy",
-   "score": ""
+   "score": "2-2"
   },
   {
    "match_id": 4064024,
@@ -1042,7 +1042,7 @@
    "round": 15,
    "home": "Stade Lavallois",
    "away": "Dunkerque",
-   "score": ""
+   "score": "2-4"
   },
   {
    "match_id": 4064026,
@@ -1050,7 +1050,7 @@
    "round": 15,
    "home": "US Boulogne",
    "away": "Rodez",
-   "score": ""
+   "score": "3-2"
   },
   {
    "match_id": 4064023,
