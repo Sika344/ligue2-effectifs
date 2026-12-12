@@ -2,7 +2,7 @@
  "competition": "Ligue 1",
  "season": "2026-2027",
  "season_id": 351,
- "updated": "2026-12-11T18:01:43Z",
+ "updated": "2026-12-12T06:39:00Z",
  "matches": [
   {
    "match_id": 4063520,
@@ -946,7 +946,7 @@
    "round": 14,
    "home": "Auxerre",
    "away": "Toulouse",
-   "score": ""
+   "score": "1-1"
   },
   {
    "match_id": 4063790,
