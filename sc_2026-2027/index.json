@@ -2,7 +2,7 @@
  "competition": "Ligue 2",
  "season": "2026-2027",
  "season_id": 351,
- "updated": "2026-12-12T17:44:03Z",
+ "updated": "2026-12-13T06:37:12Z",
  "matches": [
   {
    "match_id": 4063892,
@@ -1066,7 +1066,7 @@
    "round": 15,
    "home": "Pau",
    "away": "Saint-Étienne",
-   "score": ""
+   "score": "3-3"
   },
   {
    "match_id": 4064020,
@@ -1074,7 +1074,7 @@
    "round": 15,
    "home": "Red Star FC",
    "away": "Grenoble Foot",
-   "score": ""
+   "score": "1-0"
   },
   {
    "match_id": 4064019,
