@@ -2,7 +2,7 @@
  "competition": "Ligue 2",
  "season": "2026-2027",
  "season_id": 351,
- "updated": "2026-12-13T06:37:12Z",
+ "updated": "2026-12-13T17:56:51Z",
  "matches": [
   {
    "match_id": 4063892,
@@ -1058,7 +1058,7 @@
    "round": 15,
    "home": "Metz",
    "away": "Stade de Reims",
-   "score": ""
+   "score": "1-2"
   },
   {
    "match_id": 4064021,

@@ -2,7 +2,7 @@
  "competition": "Ligue 1",
  "season": "2026-2027",
  "season_id": 351,
- "updated": "2026-12-13T06:39:26Z",
+ "updated": "2026-12-13T17:58:34Z",
  "matches": [
   {
    "match_id": 4063520,
@@ -954,7 +954,7 @@
    "round": 14,
    "home": "Angers",
    "away": "Strasbourg",
-   "score": ""
+   "score": "1-0"
   },
   {
    "match_id": 4063787,
@@ -962,7 +962,7 @@
    "round": 14,
    "home": "Le Havre",
    "away": "Le Mans",
-   "score": ""
+   "score": "2-0"
   },
   {
    "match_id": 4063788,
@@ -970,7 +970,7 @@
    "round": 14,
    "home": "OGC Nice",
    "away": "Lens",
-   "score": ""
+   "score": "1-2"
   },
   {
    "match_id": 4063791,
