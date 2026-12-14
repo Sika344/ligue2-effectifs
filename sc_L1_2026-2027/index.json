@@ -2,7 +2,7 @@
  "competition": "Ligue 1",
  "season": "2026-2027",
  "season_id": 351,
- "updated": "2026-12-14T06:22:58Z",
+ "updated": "2026-12-14T18:38:11Z",
  "matches": [
   {
    "match_id": 4063520,
@@ -1002,7 +1002,7 @@
    "round": 14,
    "home": "Lyon",
    "away": "Olympique de Marseille",
-   "score": ""
+   "score": "1-2"
   },
   {
    "match_id": 4063794,
