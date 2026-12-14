@@ -2,7 +2,7 @@
  "competition": "Ligue 1",
  "season": "2026-2027",
  "season_id": 351,
- "updated": "2026-12-13T17:58:34Z",
+ "updated": "2026-12-14T06:22:58Z",
  "matches": [
   {
    "match_id": 4063520,
@@ -994,7 +994,7 @@
    "round": 14,
    "home": "Lorient",
    "away": "Lille",
-   "score": ""
+   "score": "2-0"
   },
   {
    "match_id": 4063795,
@@ -1010,7 +1010,7 @@
    "round": 14,
    "home": "Rennes",
    "away": "AS Monaco",
-   "score": ""
+   "score": "4-2"
   },
   {
    "match_id": 4063796,

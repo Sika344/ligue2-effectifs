@@ -5474,23 +5474,23 @@
      "rc": 0
     },
     {
-     "num": 19,
-     "name": "MUPEMBA",
-     "fullname": "Noa-Grace Mupemba",
+     "num": 10,
+     "name": "SELLOUKI",
+     "fullname": "Malik Sellouki",
      "pos": "ATT",
      "posDesc": "ST",
-     "height": 170,
-     "age": 24,
+     "height": 177,
+     "age": 26,
      "photo": "",
      "photoLFP": false,
      "ajouteStatsBomb": true,
      "g": 0,
      "a": 0,
-     "mins": 47,
+     "mins": 173,
      "yc": 0,
      "y2": 0,
      "rc": 0,
-     "sbId": 405985
+     "sbId": 86721
     },
     {
      "num": 4,
@@ -5512,23 +5512,23 @@
      "sbId": 132577
     },
     {
-     "num": 10,
-     "name": "SELLOUKI",
-     "fullname": "Malik Sellouki",
+     "num": 19,
+     "name": "MUPEMBA",
+     "fullname": "Noa-Grace Mupemba",
      "pos": "ATT",
      "posDesc": "ST",
-     "height": 177,
-     "age": 26,
+     "height": 170,
+     "age": 24,
      "photo": "",
      "photoLFP": false,
      "ajouteStatsBomb": true,
      "g": 0,
      "a": 0,
-     "mins": 173,
+     "mins": 47,
      "yc": 0,
      "y2": 0,
      "rc": 0,
-     "sbId": 86721
+     "sbId": 405985
     }
    ]
   },
@@ -8429,25 +8429,6 @@
      "sbId": 410936
     },
     {
-     "num": 65,
-     "name": "LAMY",
-     "fullname": "Hugo Florent Nicolas Lamy",
-     "pos": "DEF",
-     "posDesc": "RWB",
-     "height": 178,
-     "age": 22,
-     "photo": "",
-     "photoLFP": false,
-     "ajouteStatsBomb": true,
-     "g": 0,
-     "a": 0,
-     "mins": 80,
-     "yc": 0,
-     "y2": 0,
-     "rc": 0,
-     "sbId": 151926
-    },
-    {
      "num": 11,
      "name": "GUIRASSY",
      "fullname": "Bahereba Guirassy",
@@ -8465,6 +8446,25 @@
      "y2": 0,
      "rc": 0,
      "sbId": 410939
+    },
+    {
+     "num": 65,
+     "name": "LAMY",
+     "fullname": "Hugo Florent Nicolas Lamy",
+     "pos": "DEF",
+     "posDesc": "RWB",
+     "height": 178,
+     "age": 22,
+     "photo": "",
+     "photoLFP": false,
+     "ajouteStatsBomb": true,
+     "g": 0,
+     "a": 0,
+     "mins": 80,
+     "yc": 0,
+     "y2": 0,
+     "rc": 0,
+     "sbId": 151926
     }
    ]
   },
@@ -12482,5 +12482,5 @@
   }
  },
  "statsSource": "StatsBomb comp 8 saison 351",
- "statsUpdated": "2026-12-13 15:58 UTC"
+ "statsUpdated": "2026-12-14 04:09 UTC"
 }
