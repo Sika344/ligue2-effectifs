@@ -2,7 +2,7 @@
  "competition": "Ligue 2",
  "season": "2026-2027",
  "season_id": 351,
- "updated": "2026-12-14T18:36:01Z",
+ "updated": "2026-12-15T06:20:21Z",
  "matches": [
   {
    "match_id": 4063892,
@@ -1181,38 +1181,6 @@
    "score": ""
   },
   {
-   "match_id": 4064037,
-   "date": "2027-01-15",
-   "round": 17,
-   "home": "Nantes",
-   "away": "Metz",
-   "score": ""
-  },
-  {
-   "match_id": 4064041,
-   "date": "2027-01-15",
-   "round": 17,
-   "home": "Pau",
-   "away": "Stade de Reims",
-   "score": ""
-  },
-  {
-   "match_id": 4064044,
-   "date": "2027-01-15",
-   "round": 17,
-   "home": "Red Star FC",
-   "away": "FC Annecy",
-   "score": ""
-  },
-  {
-   "match_id": 4064040,
-   "date": "2027-01-15",
-   "round": 17,
-   "home": "Saint-Étienne",
-   "away": "US Boulogne",
-   "score": ""
-  },
-  {
    "match_id": 4064042,
    "date": "2027-01-15",
    "round": 17,
@@ -1226,6 +1194,38 @@
    "round": 17,
    "home": "Stade Lavallois",
    "away": "Guingamp",
+   "score": ""
+  },
+  {
+   "match_id": 4064037,
+   "date": "2027-01-16",
+   "round": 17,
+   "home": "Nantes",
+   "away": "Metz",
+   "score": ""
+  },
+  {
+   "match_id": 4064044,
+   "date": "2027-01-16",
+   "round": 17,
+   "home": "Red Star FC",
+   "away": "FC Annecy",
+   "score": ""
+  },
+  {
+   "match_id": 4064040,
+   "date": "2027-01-16",
+   "round": 17,
+   "home": "Saint-Étienne",
+   "away": "US Boulogne",
+   "score": ""
+  },
+  {
+   "match_id": 4064041,
+   "date": "2027-01-18",
+   "round": 17,
+   "home": "Pau",
+   "away": "Stade de Reims",
    "score": ""
   },
   {
