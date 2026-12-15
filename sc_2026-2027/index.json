@@ -2,7 +2,7 @@
  "competition": "Ligue 2",
  "season": "2026-2027",
  "season_id": 351,
- "updated": "2026-12-15T06:20:21Z",
+ "updated": "2026-12-15T18:16:55Z",
  "matches": [
   {
    "match_id": 4063892,
@@ -1082,7 +1082,7 @@
    "round": 15,
    "home": "Sochaux",
    "away": "Montpellier",
-   "score": ""
+   "score": "0-0"
   },
   {
    "match_id": 4064032,
