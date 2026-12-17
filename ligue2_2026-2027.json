@@ -5474,23 +5474,23 @@
      "rc": 0
     },
     {
-     "num": 19,
-     "name": "MUPEMBA",
-     "fullname": "Noa-Grace Mupemba",
-     "pos": "ATT",
-     "posDesc": "ST",
-     "height": 170,
-     "age": 24,
+     "num": 4,
+     "name": "GONCALVES",
+     "fullname": "Bryan Goncalves",
+     "pos": "DEF",
+     "posDesc": "CB",
+     "height": 190,
+     "age": 30,
      "photo": "",
      "photoLFP": false,
      "ajouteStatsBomb": true,
      "g": 0,
      "a": 0,
-     "mins": 47,
+     "mins": 23,
      "yc": 0,
      "y2": 0,
      "rc": 0,
-     "sbId": 405985
+     "sbId": 132577
     },
     {
      "num": 10,
@@ -5512,23 +5512,23 @@
      "sbId": 86721
     },
     {
-     "num": 4,
-     "name": "GONCALVES",
-     "fullname": "Bryan Goncalves",
-     "pos": "DEF",
-     "posDesc": "CB",
-     "height": 190,
-     "age": 30,
+     "num": 19,
+     "name": "MUPEMBA",
+     "fullname": "Noa-Grace Mupemba",
+     "pos": "ATT",
+     "posDesc": "ST",
+     "height": 170,
+     "age": 24,
      "photo": "",
      "photoLFP": false,
      "ajouteStatsBomb": true,
      "g": 0,
      "a": 0,
-     "mins": 23,
+     "mins": 47,
      "yc": 0,
      "y2": 0,
      "rc": 0,
-     "sbId": 132577
+     "sbId": 405985
     }
    ]
   },
@@ -8430,25 +8430,6 @@
      "sbId": 410936
     },
     {
-     "num": 11,
-     "name": "GUIRASSY",
-     "fullname": "Bahereba Guirassy",
-     "pos": "ATT",
-     "posDesc": "ST",
-     "height": 186,
-     "age": 20,
-     "photo": "",
-     "photoLFP": false,
-     "ajouteStatsBomb": true,
-     "g": 1,
-     "a": 1,
-     "mins": 335,
-     "yc": 0,
-     "y2": 0,
-     "rc": 0,
-     "sbId": 410939
-    },
-    {
      "num": 65,
      "name": "LAMY",
      "fullname": "Hugo Florent Nicolas Lamy",
@@ -8466,6 +8447,25 @@
      "y2": 0,
      "rc": 0,
      "sbId": 151926
+    },
+    {
+     "num": 11,
+     "name": "GUIRASSY",
+     "fullname": "Bahereba Guirassy",
+     "pos": "ATT",
+     "posDesc": "ST",
+     "height": 186,
+     "age": 20,
+     "photo": "",
+     "photoLFP": false,
+     "ajouteStatsBomb": true,
+     "g": 1,
+     "a": 1,
+     "mins": 335,
+     "yc": 0,
+     "y2": 0,
+     "rc": 0,
+     "sbId": 410939
     }
    ]
   },
@@ -11092,25 +11092,6 @@
      "rc": 0
     },
     {
-     "num": 26,
-     "name": "BENCHAMA",
-     "fullname": "Samy Benchama",
-     "pos": "MID",
-     "posDesc": "CM",
-     "height": 187,
-     "age": 26,
-     "photo": "",
-     "photoLFP": false,
-     "ajouteStatsBomb": true,
-     "g": 0,
-     "a": 0,
-     "mins": 103,
-     "yc": 0,
-     "y2": 0,
-     "rc": 0,
-     "sbId": 45957
-    },
-    {
      "num": 5,
      "name": "HOUILLIEZ",
      "fullname": "Clément Jolibois Houilliez",
@@ -11128,6 +11109,25 @@
      "y2": 0,
      "rc": 0,
      "sbId": 440528
+    },
+    {
+     "num": 26,
+     "name": "BENCHAMA",
+     "fullname": "Samy Benchama",
+     "pos": "MID",
+     "posDesc": "CM",
+     "height": 187,
+     "age": 26,
+     "photo": "",
+     "photoLFP": false,
+     "ajouteStatsBomb": true,
+     "g": 0,
+     "a": 0,
+     "mins": 103,
+     "yc": 0,
+     "y2": 0,
+     "rc": 0,
+     "sbId": 45957
     },
     {
      "num": 18,
@@ -12483,5 +12483,5 @@
   }
  },
  "statsSource": "StatsBomb comp 8 saison 351",
- "statsUpdated": "2026-12-17 04:06 UTC"
+ "statsUpdated": "2026-12-17 16:02 UTC"
 }
