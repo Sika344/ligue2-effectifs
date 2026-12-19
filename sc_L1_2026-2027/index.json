@@ -2,7 +2,7 @@
  "competition": "Ligue 1",
  "season": "2026-2027",
  "season_id": 351,
- "updated": "2026-12-19T05:56:05Z",
+ "updated": "2026-12-19T17:39:37Z",
  "matches": [
   {
    "match_id": 4063520,
@@ -2021,14 +2021,6 @@
    "score": ""
   },
   {
-   "match_id": 4064217,
-   "date": "2027-04-14",
-   "round": 29,
-   "home": "Troyes",
-   "away": "Toulouse",
-   "score": ""
-  },
-  {
    "match_id": 4064229,
    "date": "2027-04-24",
    "round": 29,
@@ -2090,6 +2082,14 @@
    "round": 29,
    "home": "Strasbourg",
    "away": "Rennes",
+   "score": ""
+  },
+  {
+   "match_id": 4064217,
+   "date": "2027-04-24",
+   "round": 29,
+   "home": "Troyes",
+   "away": "Toulouse",
    "score": ""
   },
   {
