@@ -3340,25 +3340,6 @@
      "rc": 0
     },
     {
-     "num": 27,
-     "name": "ROBINET",
-     "fullname": "Thomas Robinet",
-     "pos": "ATT",
-     "posDesc": "ST",
-     "height": 180,
-     "age": 30,
-     "photo": "",
-     "photoLFP": false,
-     "ajouteStatsBomb": true,
-     "g": 1,
-     "a": 2,
-     "mins": 379,
-     "yc": 1,
-     "y2": 0,
-     "rc": 0,
-     "sbId": 7610
-    },
-    {
      "num": 29,
      "name": "DECHERF",
      "fullname": "Marco Decherf",
@@ -3376,6 +3357,25 @@
      "y2": 0,
      "rc": 0,
      "sbId": 426560
+    },
+    {
+     "num": 27,
+     "name": "ROBINET",
+     "fullname": "Thomas Robinet",
+     "pos": "ATT",
+     "posDesc": "ST",
+     "height": 180,
+     "age": 30,
+     "photo": "",
+     "photoLFP": false,
+     "ajouteStatsBomb": true,
+     "g": 1,
+     "a": 2,
+     "mins": 379,
+     "yc": 1,
+     "y2": 0,
+     "rc": 0,
+     "sbId": 7610
     }
    ]
   },
@@ -5474,25 +5474,6 @@
      "rc": 0
     },
     {
-     "num": 10,
-     "name": "SELLOUKI",
-     "fullname": "Malik Sellouki",
-     "pos": "ATT",
-     "posDesc": "ST",
-     "height": 177,
-     "age": 26,
-     "photo": "",
-     "photoLFP": false,
-     "ajouteStatsBomb": true,
-     "g": 0,
-     "a": 0,
-     "mins": 173,
-     "yc": 0,
-     "y2": 0,
-     "rc": 0,
-     "sbId": 86721
-    },
-    {
      "num": 4,
      "name": "GONCALVES",
      "fullname": "Bryan Goncalves",
@@ -5510,6 +5491,25 @@
      "y2": 0,
      "rc": 0,
      "sbId": 132577
+    },
+    {
+     "num": 10,
+     "name": "SELLOUKI",
+     "fullname": "Malik Sellouki",
+     "pos": "ATT",
+     "posDesc": "ST",
+     "height": 177,
+     "age": 26,
+     "photo": "",
+     "photoLFP": false,
+     "ajouteStatsBomb": true,
+     "g": 0,
+     "a": 0,
+     "mins": 173,
+     "yc": 0,
+     "y2": 0,
+     "rc": 0,
+     "sbId": 86721
     },
     {
      "num": 19,
@@ -9759,25 +9759,6 @@
      "rc": 0
     },
     {
-     "num": 21,
-     "name": "HACHEM",
-     "fullname": "Abdelsamad Hachem",
-     "pos": "ATT",
-     "posDesc": "ST",
-     "height": 188,
-     "age": 24,
-     "photo": "",
-     "photoLFP": false,
-     "ajouteStatsBomb": true,
-     "g": 0,
-     "a": 0,
-     "mins": 5,
-     "yc": 0,
-     "y2": 0,
-     "rc": 0,
-     "sbId": 440100
-    },
-    {
      "num": 26,
      "name": "HACHEM",
      "fullname": "Ryad Hachem",
@@ -9795,6 +9776,25 @@
      "y2": 0,
      "rc": 0,
      "sbId": 133468
+    },
+    {
+     "num": 21,
+     "name": "HACHEM",
+     "fullname": "Abdelsamad Hachem",
+     "pos": "ATT",
+     "posDesc": "ST",
+     "height": 188,
+     "age": 24,
+     "photo": "",
+     "photoLFP": false,
+     "ajouteStatsBomb": true,
+     "g": 0,
+     "a": 0,
+     "mins": 5,
+     "yc": 0,
+     "y2": 0,
+     "rc": 0,
+     "sbId": 440100
     }
    ]
   },
@@ -11092,23 +11092,23 @@
      "rc": 0
     },
     {
-     "num": 5,
-     "name": "HOUILLIEZ",
-     "fullname": "Clément Jolibois Houilliez",
-     "pos": "DEF",
-     "posDesc": "CB",
-     "height": 192,
-     "age": 29,
+     "num": 26,
+     "name": "BENCHAMA",
+     "fullname": "Samy Benchama",
+     "pos": "MID",
+     "posDesc": "CM",
+     "height": 187,
+     "age": 26,
      "photo": "",
      "photoLFP": false,
      "ajouteStatsBomb": true,
      "g": 0,
      "a": 0,
-     "mins": 17,
+     "mins": 103,
      "yc": 0,
      "y2": 0,
      "rc": 0,
-     "sbId": 440528
+     "sbId": 45957
     },
     {
      "num": 18,
@@ -11130,23 +11130,23 @@
      "sbId": 158938
     },
     {
-     "num": 26,
-     "name": "BENCHAMA",
-     "fullname": "Samy Benchama",
-     "pos": "MID",
-     "posDesc": "CM",
-     "height": 187,
-     "age": 26,
+     "num": 5,
+     "name": "HOUILLIEZ",
+     "fullname": "Clément Jolibois Houilliez",
+     "pos": "DEF",
+     "posDesc": "CB",
+     "height": 192,
+     "age": 29,
      "photo": "",
      "photoLFP": false,
      "ajouteStatsBomb": true,
      "g": 0,
      "a": 0,
-     "mins": 103,
+     "mins": 17,
      "yc": 0,
      "y2": 0,
      "rc": 0,
-     "sbId": 45957
+     "sbId": 440528
     }
    ]
   },
@@ -12483,5 +12483,5 @@
   }
  },
  "statsSource": "StatsBomb comp 8 saison 351",
- "statsUpdated": "2026-12-19 15:47 UTC"
+ "statsUpdated": "2026-12-20 04:23 UTC"
 }
