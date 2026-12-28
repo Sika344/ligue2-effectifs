@@ -2,7 +2,7 @@
  "competition": "Ligue 2",
  "season": "2026-2027",
  "season_id": 351,
- "updated": "2026-12-27T17:52:23Z",
+ "updated": "2026-12-28T06:18:53Z",
  "matches": [
   {
    "match_id": 4063892,
@@ -1325,22 +1325,6 @@
    "score": ""
   },
   {
-   "match_id": 4064060,
-   "date": "2027-01-29",
-   "round": 19,
-   "home": "Nancy",
-   "away": "US Boulogne",
-   "score": ""
-  },
-  {
-   "match_id": 4064061,
-   "date": "2027-01-29",
-   "round": 19,
-   "home": "Nantes",
-   "away": "Guingamp",
-   "score": ""
-  },
-  {
    "match_id": 4064062,
    "date": "2027-01-29",
    "round": 19,
@@ -1357,19 +1341,35 @@
    "score": ""
   },
   {
-   "match_id": 4064056,
-   "date": "2027-01-29",
-   "round": 19,
-   "home": "Saint-Étienne",
-   "away": "Dunkerque",
-   "score": ""
-  },
-  {
    "match_id": 4064055,
    "date": "2027-01-29",
    "round": 19,
    "home": "Sochaux",
    "away": "Stade de Reims",
+   "score": ""
+  },
+  {
+   "match_id": 4064060,
+   "date": "2027-01-30",
+   "round": 19,
+   "home": "Nancy",
+   "away": "US Boulogne",
+   "score": ""
+  },
+  {
+   "match_id": 4064061,
+   "date": "2027-01-30",
+   "round": 19,
+   "home": "Nantes",
+   "away": "Guingamp",
+   "score": ""
+  },
+  {
+   "match_id": 4064056,
+   "date": "2027-01-30",
+   "round": 19,
+   "home": "Saint-Étienne",
+   "away": "Dunkerque",
    "score": ""
   },
   {
